@@ -1,6 +1,4 @@
-
 import numpy as np
-
 
 def validate_topology(adjacency_matrix, n=8, d=4):
     """Check if a network topology follows the assignment rules."""

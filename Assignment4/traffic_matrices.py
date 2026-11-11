@@ -1,6 +1,4 @@
-
 import numpy as np
-
 
 def uniform_traffic(n=8, d=4):
     """Create a matrix where each node sends traffic equally to everyone else."""

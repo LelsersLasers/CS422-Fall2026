@@ -1,4 +1,3 @@
-
 import numpy as np
 
 from implementation import optimize_arbitrary_traffic

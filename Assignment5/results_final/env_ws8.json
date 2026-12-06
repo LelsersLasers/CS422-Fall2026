@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-06T03:08:29.379407+00:00",
+  "backend": "gloo",
+  "world_size": 8,
+  "message_sizes_bytes": [
+    1024,
+    4096,
+    16384,
+    65536,
+    262144,
+    1048576,
+    4194304,
+    16777216
+  ],
+  "warmup_iterations": 2,
+  "benchmark_iterations": 10,
+  "python_version": "3.12.3",
+  "torch_version": "2.15.0+cpu",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 24,
+  "env_overrides": {
+    "BENCH_ITERATIONS": "10",
+    "BENCH_WARMUP": "2",
+    "BENCH_MESSAGE_BYTES": "1024,4096,16384,65536,262144,1048576,4194304,16777216",
+    "BENCH_RESULTS_DIR": "results_final",
+    "RANK": "0",
+    "WORLD_SIZE": "8",
+    "MASTER_ADDR": "Aurora.localdomain",
+    "MASTER_PORT": "44143"
+  }
+}
